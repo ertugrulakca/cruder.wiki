@@ -13,21 +13,20 @@ Run the following command:
 
 Published stuff in the directory looks like,
 
-|- public
-    |- stisla
-|- resources
-    |- views
-        |- cms
-            |- layouts
-                |- app.blade.php
-                |- error_message.blade.php
-                |- footer.blade.php
-                |- menu.blade.php
-                |- sidebar.blade.php
-                |- navbar.blade.php
-                |- pagination.blade.php
-                |- template_scripts.blade.php
-                |- template_styles.blade.php
-            |- api_rows.blade.php
-            |- index.blade.php
-
+- public
+    - stisla
+ - resources
+    - views
+        - cms
+            - layouts
+                - app.blade.php
+                - error_message.blade.php
+                - footer.blade.php
+                - menu.blade.php
+                - sidebar.blade.php
+                - navbar.blade.php
+                - pagination.blade.php
+                - template_scripts.blade.php
+                - template_styles.blade.php
+            - api_rows.blade.php
+            - index.blade.php
